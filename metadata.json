@@ -1,0 +1,6 @@
+{
+  "name": "CineVision",
+  "description": "Photorealistic virtual cinema platform for exploring 3D auditoriums, inspecting theatre architecture, and testing spatial media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
